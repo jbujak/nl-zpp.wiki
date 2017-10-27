@@ -1,6 +1,6 @@
 ptd - pointer to data
 
-# ptd_parser::try_value_to_ptd
+# ptd_parser::fun_def_to_ptd
 
 Bierze węzeł drzewa AST (ciało funkcji) i zwraca typ definiowany przez tę funkcję.
 
