@@ -19,6 +19,7 @@ Sposób skakania zależy od edytora, na przykład w vimie trzeba dodać do .vimr
 * Wcięcia tabami
 * Linie do 120 znaków
 * Typujemy każdą nową funkcję. Jeśli nic nie zwraca, to jest typu ```ptd::void()```.
+* Typujemy każdy nowy argument
 * Białe znaki w wyrażeniach:
 ```
 if (warunek) {
